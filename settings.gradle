@@ -7,11 +7,11 @@ pluginManagement {
     }
 }
 dependencyResolutionManagement {
-    http://repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    //repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
         mavenCentral()
     }
 }
-http://rootProject.name = "AhsanCarLauncher"
+//rootProject.name = "AhsanCarLauncher"
 include ':app'
